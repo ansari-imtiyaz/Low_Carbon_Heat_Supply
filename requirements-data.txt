@@ -1,0 +1,4 @@
+-r requirements.txt
+s3fs
+omfiles
+pvlib
